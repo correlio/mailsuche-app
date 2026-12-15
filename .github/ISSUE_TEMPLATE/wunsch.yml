@@ -1,0 +1,17 @@
+name: Wunsch äußern
+description: Eine Idee, was MailSuche besser machen könnte.
+title: "Wunsch: "
+labels: ["wunsch"]
+body:
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was wünschst du dir?
+      description: Beschreib, was du tun möchtest und woran es heute hakt. Ein Beispiel hilft oft mehr als ein Lösungsvorschlag.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativen
+    attributes:
+      label: Wie machst du es bisher?
+      description: Optional.

@@ -1,0 +1,37 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet.
+title: "Fehler: "
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Meldung. Am schnellsten geht es über das Menü von MailSuche: „Hilfe & Feedback“ → „Fehler melden“. Dann sind Version und macOS schon eingetragen und die Diagnose liegt in der Zwischenablage.
+        Bitte keine Mailinhalte, Adressen oder Namen hier einfügen. Issues sind öffentlich.
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MailSuche-Version
+      placeholder: "0.2.2"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS-Version
+      placeholder: "27.2"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnose
+    attributes:
+      label: Diagnose
+      description: Aus dem Menü „Hilfe & Feedback“ → „Diagnose kopieren“, dann hier einfügen (⌘V). Sie enthält keine Mailinhalte, Betreffs oder Adressen.
+      render: text
