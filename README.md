@@ -49,6 +49,10 @@ Issues hier sind öffentlich sichtbar.
 - „Antworten“ öffnet die Mail in Apple Mail; die Antwort schreibst du dort.
 - „Beim Anmelden starten“ funktioniert nur, wenn die App in „Programme“ liegt.
 
-Der Quellcode ist derzeit nicht öffentlich.
+## Rechtliches
+
+MailSuche ist kostenlos. Es gelten die [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.md). Bitte gib die App nicht weiter, sondern verweise auf diese Seite. Der Quellcode ist derzeit nicht öffentlich.
+
+[Impressum](https://correl.io/impressum) · [Datenschutz](https://correl.io/datenschutz)
 
 © correlio gmbh & co. kg
