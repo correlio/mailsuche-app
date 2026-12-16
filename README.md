@@ -38,7 +38,7 @@ Im Menü von MailSuche findest du „Hilfe & Feedback“.
 
 - **Fehler melden** öffnet hier ein [Formular](https://github.com/correlio/mailsuche-app/issues/new/choose). Die Diagnose liegt dann in der Zwischenablage und kann ins Formular eingefügt werden. Sie enthält Versionen, Zähler und Statusmeldungen, aber keine Mailinhalte, Betreffs oder Adressen.
 - **Wunsch äußern** öffnet das Formular für Vorschläge.
-- **Per Mail schreiben** öffnet eine Mail an mailsuche@correl.io. Das ist der Weg ohne GitHub-Konto und für alles, was nicht öffentlich sein soll.
+- **Per Mail schreiben** öffnet eine Mail an app-support@correl.io. Das ist der Weg ohne GitHub-Konto und für alles, was nicht öffentlich sein soll.
 
 Issues hier sind öffentlich sichtbar.
 
